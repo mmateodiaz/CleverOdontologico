@@ -15,28 +15,28 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/70 bg-white/85 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-12">
+    <header className="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+      <div className="flex w-full items-center justify-between px-6 py-4 sm:px-10 xl:px-16">
         <a href="#" className="group flex items-center gap-3.5">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-sky-500 text-white shadow-md shadow-sky-500/20 transition-transform duration-300 group-hover:scale-105">
-            <span className="text-xl font-extrabold tracking-tight">C</span>
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-500 text-white shadow-md shadow-sky-500/25 transition-transform duration-300 group-hover:scale-105">
+            <span className="text-2xl font-extrabold tracking-tight">C</span>
           </div>
           <div className="leading-tight">
-            <span className="block text-[11px] font-bold uppercase tracking-[0.18em] text-sky-600">
+            <span className="block text-xs font-bold uppercase tracking-[0.18em] text-sky-600">
               Centro Odontológico
             </span>
-            <span className="block text-xl font-extrabold tracking-tight text-slate-900">
+            <span className="block text-2xl font-extrabold tracking-tight text-slate-900">
               {CLINIC_INFO.shortName}
             </span>
           </div>
         </a>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-9 lg:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="relative text-[15px] font-medium text-slate-600 transition-colors hover:text-sky-600 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-sky-500 after:transition-all after:duration-300 hover:after:w-full"
+              className="relative text-base font-semibold text-slate-600 transition-colors hover:text-sky-600 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-sky-500 after:transition-all after:duration-300 hover:after:w-full"
             >
               {link.label}
             </a>
@@ -48,10 +48,10 @@ export default function Navbar() {
             href={buildWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-sky-500 px-6 py-3 text-[15px] font-semibold text-white shadow-md shadow-sky-500/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-sky-600 hover:shadow-lg hover:shadow-sky-500/30"
+            className="inline-flex items-center gap-2 rounded-full bg-sky-500 px-7 py-3.5 text-base font-semibold text-white shadow-md shadow-sky-500/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-sky-600"
           >
             Agendar turno
-            <ArrowUpRight className="h-4 w-4" />
+            <ArrowUpRight className="h-5 w-5" />
           </a>
         </div>
 
@@ -72,7 +72,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="rounded-xl px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50"
+                className="rounded-xl px-3 py-2.5 text-lg font-medium text-slate-700 hover:bg-slate-50"
               >
                 {link.label}
               </a>
@@ -84,7 +84,7 @@ export default function Navbar() {
               className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-sky-500 px-6 py-3.5 text-base font-semibold text-white"
             >
               Agendar turno por WhatsApp
-              <ArrowUpRight className="h-4 w-4" />
+              <ArrowUpRight className="h-5 w-5" />
             </a>
           </nav>
         </div>
