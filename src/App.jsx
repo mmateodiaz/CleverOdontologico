@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import TurnoRapido from "./components/TurnoRapido";
 import ObrasSociales from "./components/ObrasSociales";
 import Especialidades from "./components/Especialidades";
 import Nosotros from "./components/Nosotros";
@@ -34,6 +35,7 @@ export default function App() {
       <Navbar />
       <main className="w-full flex-1">
         <Hero />
+        <TurnoRapido />
         <ObrasSociales />
         <Especialidades />
         <Nosotros />
